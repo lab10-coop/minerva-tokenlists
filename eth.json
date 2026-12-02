@@ -1793,11 +1793,11 @@
   },
   {
     "chainId": 1,
-    "name": "Ten Best Coins",
     "address": "0x03042ae6fcfd53e3a0baa1fab5ce70e0cb74e6fb",
-    "decimals": 18,
+    "name": "Ten Best Coins",
     "symbol": "TBC",
-    "logoURI": "https://s2.coinmarketcap.com/static/img/coins/64x64/21829.png"
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/27312/thumb/10_vector_coin.png?1749577274"
   },
   {
     "chainId": 1,
@@ -5888,11 +5888,11 @@
   },
   {
     "chainId": 1,
-    "address": "0x0b57b7333c43fe900d17a81bddc67c88c825afd6",
     "name": "SDollar",
-    "symbol": "SDLR",
+    "address": "0x0b57b7333c43fe900d17a81bddc67c88c825afd6",
     "decimals": 18,
-    "logoURI": "https://assets.coingecko.com/coins/images/102180395/thumb/coingecko-sdlr-token-icon-200.png?1795388241"
+    "symbol": "SDLR",
+    "logoURI": "https://s2.coinmarketcap.com/static/img/coins/64x64/42955.png"
   },
   {
     "chainId": 1,
@@ -35912,6 +35912,14 @@
   },
   {
     "chainId": 1,
+    "name": "AmericanFortress",
+    "address": "0x48d7d152cb996610773cb8be14cd0913172895b1",
+    "decimals": 18,
+    "symbol": "AF",
+    "logoURI": "https://s2.coinmarketcap.com/static/img/coins/64x64/42981.png"
+  },
+  {
+    "chainId": 1,
     "name": "Shikage",
     "address": "0x48dd66bb5418a14b1ccca6ea61002b1cdeff2ca1",
     "decimals": 18,
@@ -46998,14 +47006,6 @@
   },
   {
     "chainId": 1,
-    "address": "0x600225fc4741929e39fbafed7c9de8fa2aeafb1e",
-    "name": "Claudia",
-    "symbol": "CLAUDIA",
-    "decimals": 18,
-    "logoURI": "https://assets.coingecko.com/coins/images/102179394/thumb/claudia.jpg?1791702764"
-  },
-  {
-    "chainId": 1,
     "name": "StonieCoin BETA",
     "address": "0x600606697fc8f644dfffcab1efd084d80b5f10bf",
     "decimals": 18,
@@ -48491,6 +48491,14 @@
     "decimals": 18,
     "symbol": "SAFEBTC",
     "logoURI": "https://s2.coinmarketcap.com/static/img/coins/64x64/8993.png"
+  },
+  {
+    "chainId": 1,
+    "address": "0x62da71e8e2bd84dc718bdf570f56e077fbb9c502",
+    "name": "LiquidManzana",
+    "symbol": "LQDM",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180524/thumb/lqdm-logo.png?1796230348"
   },
   {
     "chainId": 1,
@@ -54035,14 +54043,6 @@
     "decimals": 18,
     "symbol": "BLCT",
     "logoURI": "https://s2.coinmarketcap.com/static/img/coins/64x64/5280.png"
-  },
-  {
-    "chainId": 1,
-    "address": "0x6d34013052c8fe696805dde682ae8086be5655cc",
-    "name": "Super Inu",
-    "symbol": "SI",
-    "decimals": 18,
-    "logoURI": "https://assets.coingecko.com/coins/images/102179869/thumb/logo.png?1793260809"
   },
   {
     "chainId": 1,
@@ -78365,11 +78365,11 @@
   },
   {
     "chainId": 1,
-    "address": "0xa038a26bf960451b8ce75ec4c92013c6307f8e4e",
     "name": "GDollar",
-    "symbol": "GDLR",
+    "address": "0xa038a26bf960451b8ce75ec4c92013c6307f8e4e",
     "decimals": 18,
-    "logoURI": "https://assets.coingecko.com/coins/images/102180377/thumb/coingecko-gdlr-token-icon-200.png?1795264853"
+    "symbol": "GDLR",
+    "logoURI": "https://s2.coinmarketcap.com/static/img/coins/64x64/42954.png"
   },
   {
     "chainId": 1,
@@ -95778,14 +95778,6 @@
   },
   {
     "chainId": 1,
-    "address": "0xc552b5706baa14c1f0104e95380ea3dc102a481f",
-    "name": "AsenseAI",
-    "symbol": "ASENSE",
-    "decimals": 18,
-    "logoURI": "https://assets.coingecko.com/coins/images/102179328/thumb/asense.png?1791465945"
-  },
-  {
-    "chainId": 1,
     "name": "MON",
     "address": "0xc555d625828c4527d477e595ff1dd5801b4a600e",
     "decimals": 18,
@@ -102841,14 +102833,6 @@
   },
   {
     "chainId": 1,
-    "address": "0xd400a048b726eba969449b342dc7c0e74187c0de",
-    "name": "UNICURVE",
-    "symbol": "UNICURVE",
-    "decimals": 18,
-    "logoURI": "https://assets.coingecko.com/coins/images/102173032/thumb/unicurve_400x400.jpg?1777385135"
-  },
-  {
-    "chainId": 1,
     "name": "TRUST",
     "address": "0xd4074c1e48e11615fd1cfe8cbe691f5ab944aaa6",
     "decimals": 18,
@@ -108516,14 +108500,6 @@
     "symbol": "ROXUSDCY",
     "decimals": 18,
     "logoURI": "https://assets.coingecko.com/coins/images/102179954/thumb/false.png?1793467868"
-  },
-  {
-    "chainId": 1,
-    "address": "0xe018d1e8747ac44d87d35197ba1e9a73a721097c",
-    "name": "Pepe Wojak",
-    "symbol": "PEJAK",
-    "decimals": 18,
-    "logoURI": "https://assets.coingecko.com/coins/images/102180398/thumb/3.png?1795413326"
   },
   {
     "chainId": 1,
@@ -122465,6 +122441,14 @@
     "decimals": 18,
     "symbol": "GOLDN",
     "logoURI": "https://s2.coinmarketcap.com/static/img/coins/64x64/33533.png"
+  },
+  {
+    "chainId": 1,
+    "name": "Ten Best Coins",
+    "address": "0xfe4107d99f24d2318ff04e3df44637503e146def",
+    "decimals": 18,
+    "symbol": "TBC",
+    "logoURI": "https://s2.coinmarketcap.com/static/img/coins/64x64/21829.png"
   },
   {
     "chainId": 1,
