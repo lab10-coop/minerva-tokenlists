@@ -8424,6 +8424,14 @@
   },
   {
     "chainId": 1,
+    "address": "0x10dedcbc9601aec2a941edbb4d13fca7fc820f38",
+    "name": "Extended",
+    "symbol": "XTEN",
+    "decimals": 6,
+    "logoURI": "https://assets.coingecko.com/coins/images/102179927/thumb/extended.png?1793359432"
+  },
+  {
+    "chainId": 1,
     "name": "Baby Alucard",
     "address": "0x10dfde4f40416d7c5f4c2b7c2b0f78ae63d66a82",
     "decimals": 18,
@@ -49462,14 +49470,6 @@
   },
   {
     "chainId": 1,
-    "address": "0x64d3c2817a22b78cacabe4baa2525065ebdf4012",
-    "name": "RaidSharksBot",
-    "symbol": "SHARX",
-    "decimals": 18,
-    "logoURI": "https://assets.coingecko.com/coins/images/36056/thumb/raidsharkbot-brand-icon-light-circle-colored.png?1710404378"
-  },
-  {
-    "chainId": 1,
     "name": "GammaSwap",
     "address": "0x64d3cae387405d91f7b0d91fb1d824a281719500",
     "decimals": 18,
@@ -56617,6 +56617,14 @@
     "decimals": 18,
     "symbol": "GHX",
     "logoURI": "https://s2.coinmarketcap.com/static/img/coins/64x64/6554.png"
+  },
+  {
+    "chainId": 1,
+    "address": "0x72934cd27c70f69c55371ee5c744b27a758882e2",
+    "name": "Saturn",
+    "symbol": "STRN",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180591/thumb/Frame_2147225000.png?1796787091"
   },
   {
     "chainId": 1,
@@ -82538,14 +82546,6 @@
     "decimals": 18,
     "symbol": "AELIN",
     "logoURI": "https://s2.coinmarketcap.com/static/img/coins/64x64/16991.png"
-  },
-  {
-    "chainId": 1,
-    "address": "0xa9c2036ad7635bcf7710aae50c9c932d003ebeb4",
-    "name": "AXION",
-    "symbol": "AXION",
-    "decimals": 18,
-    "logoURI": "https://assets.coingecko.com/coins/images/102173634/thumb/axion.png?1780589598"
   },
   {
     "chainId": 1,
@@ -165642,6 +165642,14 @@
     "address": "0x9a70815dfb644a24b57358e1041f8d0324c8f6e1",
     "decimals": 18,
     "logoURI": "https://tokens.pancakeswap.finance/images/0x9A70815DFB644a24B57358E1041F8d0324c8f6e1.png"
+  },
+  {
+    "name": "Saturn",
+    "chainId": 56,
+    "symbol": "STRN",
+    "address": "0x9b0189b80c7041c98ce354531e039b8f0fa7258d",
+    "decimals": 18,
+    "logoURI": "https://tokens.pancakeswap.finance/images/0x9b0189B80C7041c98cE354531e039b8f0fa7258D.png"
   },
   {
     "name": "DeepNode",
