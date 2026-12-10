@@ -10480,6 +10480,14 @@
   },
   {
     "chainId": 1,
+    "address": "0x150e27c944575a5a379e9c662cb116f00d766f5b",
+    "name": "USHP Limited U.S. Home Price Token",
+    "symbol": "USHP",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180635/thumb/ushp-token-circle-cream-200.png?1796863718"
+  },
+  {
+    "chainId": 1,
     "name": "Debitum",
     "address": "0x151202c9c18e495656f372281f493eb7698961d5",
     "decimals": 18,
@@ -37176,11 +37184,11 @@
   },
   {
     "chainId": 1,
-    "name": "0G",
+    "name": "Wrapped 0G",
     "address": "0x4b948d64de1f71fcd12fb586f4c776421a35b3ee",
     "decimals": 18,
-    "symbol": "0G",
-    "logoURI": "https://s2.coinmarketcap.com/static/img/coins/64x64/38337.png"
+    "symbol": "W0G",
+    "logoURI": "https://s2.coinmarketcap.com/static/img/coins/64x64/42394.png"
   },
   {
     "chainId": 1,
@@ -37448,11 +37456,11 @@
   },
   {
     "chainId": 1,
-    "name": "Wrapped 0G",
+    "name": "0G",
     "address": "0x4c1dab3be86347977f3dfc4b9688224ef2272939",
     "decimals": 18,
-    "symbol": "W0G",
-    "logoURI": "https://s2.coinmarketcap.com/static/img/coins/64x64/42394.png"
+    "symbol": "0G",
+    "logoURI": "https://s2.coinmarketcap.com/static/img/coins/64x64/38337.png"
   },
   {
     "chainId": 1,
@@ -52886,14 +52894,6 @@
   },
   {
     "chainId": 1,
-    "address": "0x6ae2a128cd07d672164ca9f2712ea737d198dd41",
-    "name": "Goat Trading",
-    "symbol": "GOAT",
-    "decimals": 18,
-    "logoURI": "https://assets.coingecko.com/coins/images/35160/thumb/logo-light1.png?1707569994"
-  },
-  {
-    "chainId": 1,
     "name": "Rentberry",
     "address": "0x6aeb95f06cda84ca345c2de0f3b7f96923a44f4c",
     "decimals": 14,
@@ -54587,6 +54587,14 @@
     "symbol": "ASSTON",
     "decimals": 18,
     "logoURI": "https://assets.coingecko.com/coins/images/102179933/thumb/asston.png?1793361245"
+  },
+  {
+    "chainId": 1,
+    "address": "0x6e90873db667b84dc2d5ad55127b3a327803fa13",
+    "name": "Soroxy",
+    "symbol": "SRX",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180623/thumb/soroxy200X200.png?1796811080"
   },
   {
     "chainId": 1,
@@ -72078,14 +72086,6 @@
   },
   {
     "chainId": 1,
-    "address": "0x93f014930d90a0d0f17b079f71d9aa5f3adf2b27",
-    "name": "Waku",
-    "symbol": "WAKU",
-    "decimals": 18,
-    "logoURI": "https://assets.coingecko.com/coins/images/102172726/thumb/WAKWELI_LOGO_A_RVB_vert.png?1775049894"
-  },
-  {
-    "chainId": 1,
     "name": "BetSwirl",
     "address": "0x94025780a1ab58868d9b2dbbb775f44b32e8e6e5",
     "decimals": 18,
@@ -75418,14 +75418,6 @@
     "decimals": 9,
     "symbol": "PIA",
     "logoURI": "https://s2.coinmarketcap.com/static/img/coins/64x64/30894.png"
-  },
-  {
-    "chainId": 1,
-    "address": "0x9ab70e92319f0b9127df78868fd3655fb9f1e322",
-    "name": "WeWay",
-    "symbol": "WWY",
-    "decimals": 18,
-    "logoURI": "https://assets.coingecko.com/coins/images/22418/thumb/wwy.png?1696521760"
   },
   {
     "chainId": 1,
@@ -100678,14 +100670,6 @@
     "decimals": 18,
     "symbol": "TRUMP",
     "logoURI": "https://s2.coinmarketcap.com/static/img/coins/64x64/24615.png"
-  },
-  {
-    "chainId": 1,
-    "address": "0xd0194f0f077968da8ca59811e9407f54ae6c9432",
-    "name": "CleanSpark xStock",
-    "symbol": "CLSKX",
-    "decimals": 18,
-    "logoURI": "https://assets.coingecko.com/coins/images/69638/thumb/Ticker_CLSKx__Company_Name_CleanSpark__size_200x200.png?1759233644"
   },
   {
     "chainId": 1,
@@ -167274,6 +167258,14 @@
     "address": "0xd23a186a78c0b3b805505e5f8ea4083295ef9f3a",
     "decimals": 18,
     "logoURI": "https://tokens.pancakeswap.finance/images/0xd23A186A78c0B3B805505E5f8ea4083295ef9f3a.png"
+  },
+  {
+    "name": "OpenAI",
+    "chainId": 56,
+    "symbol": "oOPENAI",
+    "address": "0xd25b3d6deb9332bb5951c0318d9f357b1f0def71",
+    "decimals": 18,
+    "logoURI": "https://tokens.pancakeswap.finance/images/0xd25b3D6DEB9332BB5951C0318d9f357B1F0DEF71.png"
   },
   {
     "name": "4Stock",
