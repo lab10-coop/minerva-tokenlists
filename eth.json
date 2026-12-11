@@ -17340,11 +17340,11 @@
   },
   {
     "chainId": 1,
+    "name": "Saturn",
     "address": "0x23238f20b894f29041f48d88ee91131c395aaa71",
-    "name": "Saturn Dollar",
-    "symbol": "USDAT",
     "decimals": 6,
-    "logoURI": "https://assets.coingecko.com/coins/images/102172645/thumb/usdat.png?1774503009"
+    "symbol": "USDat",
+    "logoURI": "https://s2.coinmarketcap.com/static/img/coins/64x64/41863.png"
   },
   {
     "chainId": 1,
@@ -56628,11 +56628,11 @@
   },
   {
     "chainId": 1,
-    "address": "0x72934cd27c70f69c55371ee5c744b27a758882e2",
     "name": "Saturn",
-    "symbol": "STRN",
+    "address": "0x72934cd27c70f69c55371ee5c744b27a758882e2",
     "decimals": 18,
-    "logoURI": "https://assets.coingecko.com/coins/images/102180591/thumb/Frame_2147225000.png?1796787091"
+    "symbol": "STRN",
+    "logoURI": "https://s2.coinmarketcap.com/static/img/coins/64x64/42982.png"
   },
   {
     "chainId": 1,
@@ -67294,14 +67294,6 @@
     "symbol": "WCUSDCV3",
     "decimals": 18,
     "logoURI": "https://assets.coingecko.com/coins/images/102179465/thumb/Compound_USDC.webp?1791888946"
-  },
-  {
-    "chainId": 1,
-    "address": "0x89deb6c8918a42457bd6ddbcaaf979216c4d774c",
-    "name": "HapticAI",
-    "symbol": "HAI",
-    "decimals": 18,
-    "logoURI": "https://assets.coingecko.com/coins/images/36939/thumb/logo.png?1712850711"
   },
   {
     "chainId": 1,
@@ -101497,6 +101489,14 @@
   },
   {
     "chainId": 1,
+    "address": "0xd1845a294f6a2f702ca3d1778c76fc4254ee9f51",
+    "name": "Quanthereum",
+    "symbol": "QTH",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180640/thumb/photo_2026-12-09_11-53-30.jpg?1796959764"
+  },
+  {
+    "chainId": 1,
     "name": "UnoSwap",
     "address": "0xd18a8abed9274edbeace4b12d86a8633283435da",
     "decimals": 18,
@@ -104254,6 +104254,14 @@
     "decimals": 9,
     "symbol": "FIGHT",
     "logoURI": "https://s2.coinmarketcap.com/static/img/coins/64x64/32619.png"
+  },
+  {
+    "chainId": 1,
+    "address": "0xd75647217206052f6090678905026aa374431563",
+    "name": "RealFi USDrf (Ethereum)",
+    "symbol": "USDRF",
+    "decimals": 6,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180645/thumb/usdr-icon.png?1796965391"
   },
   {
     "chainId": 1,
