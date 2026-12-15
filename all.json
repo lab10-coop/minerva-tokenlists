@@ -8432,11 +8432,11 @@
   },
   {
     "chainId": 1,
-    "address": "0x10dedcbc9601aec2a941edbb4d13fca7fc820f38",
     "name": "Extended",
+    "address": "0x10dedcbc9601aec2a941edbb4d13fca7fc820f38",
+    "decimals": 18,
     "symbol": "XTEN",
-    "decimals": 6,
-    "logoURI": "https://assets.coingecko.com/coins/images/102179927/thumb/extended.png?1793359432"
+    "logoURI": "https://s2.coinmarketcap.com/static/img/coins/64x64/42688.png"
   },
   {
     "chainId": 1,
@@ -17073,6 +17073,14 @@
     "decimals": 18,
     "symbol": "DEMA",
     "logoURI": "https://s2.coinmarketcap.com/static/img/coins/64x64/4582.png"
+  },
+  {
+    "chainId": 1,
+    "name": "ESGIN Token",
+    "address": "0x229f6f5e01c4b3a9e6554cb8c3a8a9456a703fcb",
+    "decimals": 18,
+    "symbol": "ESGIN",
+    "logoURI": "https://s2.coinmarketcap.com/static/img/coins/64x64/42606.png"
   },
   {
     "chainId": 1,
@@ -41395,7 +41403,7 @@
     "name": "Oracle xStock",
     "symbol": "ORCLX",
     "decimals": 18,
-    "logoURI": "https://assets.coingecko.com/coins/images/55653/thumb/Ticker_ORCL__Company_Name_SP500__size_200x200_2x.png?1746864334"
+    "logoURI": "https://assets.coingecko.com/coins/images/55653/thumb/ORCLx.png?1797306251"
   },
   {
     "chainId": 1,
@@ -56985,6 +56993,14 @@
     "decimals": 18,
     "symbol": "HOOD",
     "logoURI": "https://s2.coinmarketcap.com/static/img/coins/64x64/28255.png"
+  },
+  {
+    "chainId": 1,
+    "address": "0x732a8f6c63e10ee99ad2c0c229d6607d0ac7e693",
+    "name": "Wrapped Qbit",
+    "symbol": "WQBT",
+    "decimals": 8,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180675/thumb/logo-icon-1024.png?1797277308"
   },
   {
     "chainId": 1,
@@ -73542,10 +73558,10 @@
   },
   {
     "chainId": 1,
-    "name": "USDT0",
+    "name": "UZDT",
     "address": "0x96bec292acfbaa897b569add681965fb9668abc8",
     "decimals": 18,
-    "symbol": "USDT0",
+    "symbol": "UZDT",
     "logoURI": "https://s2.coinmarketcap.com/static/img/coins/64x64/38508.png"
   },
   {
@@ -76613,14 +76629,6 @@
   },
   {
     "chainId": 1,
-    "address": "0x9d1089802ee608ba84c5c98211afe5f37f96b36c",
-    "name": "Fluid USDC",
-    "symbol": "FUSDC",
-    "decimals": 6,
-    "logoURI": "https://assets.coingecko.com/coins/images/28471/thumb/fUSDC-200x200.png?1696527465"
-  },
-  {
-    "chainId": 1,
     "name": "Zero Collateral Dai",
     "address": "0x9d1233cc46795e94029fda81aaadc1455d510f15",
     "decimals": 18,
@@ -77637,11 +77645,11 @@
   },
   {
     "chainId": 1,
-    "name": "ESGIN Token",
     "address": "0x9f293778c23da45eb7126dd4a8cb3923547e0c3d",
-    "decimals": 18,
+    "name": "ESGIN",
     "symbol": "ESGIN",
-    "logoURI": "https://s2.coinmarketcap.com/static/img/coins/64x64/42606.png"
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102179943/thumb/esgin_logo_200.png?1793466143"
   },
   {
     "chainId": 1,
@@ -93417,6 +93425,14 @@
   },
   {
     "chainId": 1,
+    "address": "0xc06c83a835247b18ef8fda4c7d1a101ea72048c1",
+    "name": "Auxite Reserve",
+    "symbol": "AUXR",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102174810/thumb/AUXR_logo_200_current.png?1785001381"
+  },
+  {
+    "chainId": 1,
     "address": "0xc06caead870d3a8af2504637b6c5b7248bed6116",
     "name": "Business Coin",
     "symbol": "BUSINESS",
@@ -99157,7 +99173,7 @@
     "name": "Quantum Computing xStock",
     "symbol": "QUBTX",
     "decimals": 18,
-    "logoURI": "https://assets.coingecko.com/coins/images/102178697/thumb/QUBTx.png?1790152787"
+    "logoURI": "https://assets.coingecko.com/coins/images/102178697/thumb/QUBTx.png?1797306297"
   },
   {
     "chainId": 1,
@@ -111978,14 +111994,6 @@
     "decimals": 18,
     "symbol": "ARTIC",
     "logoURI": "https://s2.coinmarketcap.com/static/img/coins/64x64/18769.png"
-  },
-  {
-    "chainId": 1,
-    "address": "0xe842e272a18625319cc36f64eb9f97e5ad0c32af",
-    "name": "YAK",
-    "symbol": "YAK",
-    "decimals": 9,
-    "logoURI": "https://assets.coingecko.com/coins/images/35674/thumb/cg.png?1709509096"
   },
   {
     "chainId": 1,
